@@ -10,7 +10,7 @@ Author:
 
 Link to Website (Hosted on Render):
 
-    https://wsp-assignment3.onrender.com/equipment
+    https://wsp-assignment3.onrender.com/
 
 Github Link:
 
