@@ -9,7 +9,7 @@ const equipmentRoutes = require("./routes/equipmentRoutes");
 const app = express();
 
 
-app.set("view engine", "ejs");
+app.set('view engine', "ejs");
 app.use(helmet());
 
 app.use(express.urlencoded({ extended: true }));
