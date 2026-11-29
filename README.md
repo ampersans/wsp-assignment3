@@ -16,3 +16,5 @@ Github Link:
 
     https://github.com/ampersans/wsp-assignment3
 
+Colour Palette:
+    navy + orange, built on top of Bootstrap 5

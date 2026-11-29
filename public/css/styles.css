@@ -1,22 +1,161 @@
+:root {
+    --navy: #1f2a44;
+    --orange: #e07a1f;
+    --orange-dark: #c46a17;
+    --cream: #f3efe8;
+    --peach: #fdf1e3;
+    --grey: #8a8f9a;
+    --edit-bg: #cfe3f7;
+    --del-bg: #f7d0d0;
+    --del-text: #a33333;
+
+    --bs-primary: var(--orange);
+    --bs-primary-rgb: 224, 122, 31;
+    --bs-link-color: var(--orange-dark);
+    --bs-link-hover-color: var(--orange);
+}
 
 body {
-    font-family: Arial, sans-serif;
-    color: #333;
-    background: #fff;
+    background-color: #ffffff;
+    color: #222222;
 }
 
-h1, h2 {
-    margin-bottom: 1rem;
+h1, h2, h3, h4, h5 {
+    color: var(--navy);
+    font-weight: 700;
 }
 
-.form-basic {
-    max-width: 650px;
+/* Navbar */
+.app-navbar {
+    background-color: var(--navy);
+    border-bottom: 3px solid var(--orange);
+}
+.app-navbar .navbar-brand,
+.app-navbar .nav-link {
+    color: #ffffff;
+}
+.app-navbar .nav-link:hover,
+.app-navbar .nav-link:focus {
+    color: var(--orange);
 }
 
-.actions {
-    white-space: nowrap;
+/* Footer  */
+.app-footer {
+    background-color: var(--cream);
+    border-top: 2px solid var(--navy);
+    color: var(--grey);
 }
 
-footer {
-    color: #555;
+/*Buttons */
+/* Primary = orange (Add, Save, Browse Equipment) */
+.btn-primary {
+    --bs-btn-color: #ffffff;
+    --bs-btn-bg: var(--orange);
+    --bs-btn-border-color: var(--orange);
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: var(--orange-dark);
+    --bs-btn-hover-border-color: var(--orange-dark);
+    --bs-btn-active-bg: var(--orange-dark);
+    --bs-btn-active-border-color: var(--orange-dark);
+    --bs-btn-focus-shadow-rgb: 224, 122, 31;
+    font-weight: 600;
+}
+
+/* Edit = light blue with navy text */
+.btn-edit,
+.btn-warning,
+.btn-info {
+    --bs-btn-color: var(--navy);
+    --bs-btn-bg: var(--edit-bg);
+    --bs-btn-border-color: var(--navy);
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: var(--navy);
+    --bs-btn-hover-border-color: var(--navy);
+    --bs-btn-active-bg: var(--navy);
+    --bs-btn-active-border-color: var(--navy);
+}
+
+/* Delete = light red with dark red text*/
+.btn-delete,
+.btn-danger {
+    --bs-btn-color: var(--del-text);
+    --bs-btn-bg: var(--del-bg);
+    --bs-btn-border-color: var(--del-text);
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: var(--del-text);
+    --bs-btn-hover-border-color: var(--del-text);
+    --bs-btn-active-bg: var(--del-text);
+    --bs-btn-active-border-color: var(--del-text);
+}
+
+/*Cancel = white with grey border*/
+.btn-secondary,
+.btn-outline-secondary {
+    --bs-btn-color: var(--navy);
+    --bs-btn-bg: #ffffff;
+    --bs-btn-border-color: var(--grey);
+    --bs-btn-hover-color: var(--navy);
+    --bs-btn-hover-bg: var(--cream);
+    --bs-btn-hover-border-color: var(--grey);
+    --bs-btn-active-bg: var(--cream);
+    --bs-btn-active-border-color: var(--grey);
+}
+
+/*Equipment table*/
+.table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    border-color: var(--navy);
+}
+.table > :not(caption) > * > * {
+    border-color: #d9d9de;
+    vertical-align: middle;
+}
+.table-hover > tbody > tr:hover > * {
+    background-color: var(--peach);
+}
+
+
+.hero {
+    background-color: var(--peach);
+    border: 2px solid var(--orange);
+    border-radius: 0.5rem;
+    padding: 3.5rem 1rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.hero h1 {
+    font-size: 2.4rem;
+}
+
+/* Category tiles under the hero (Guitars, Keys, Drums) */
+.category-card {
+    background-color: var(--cream);
+    border: 2px solid var(--navy);
+    border-radius: 0.25rem;
+    min-height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--navy);
+    font-weight: 600;
+}
+
+.card {
+    border: 1px solid var(--navy);
+}
+
+/*Forms*/
+.form-label {
+    color: var(--navy);
+    font-weight: 600;
+}
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--orange);
+    box-shadow: 0 0 0 0.2rem rgba(224, 122, 31, 0.25);
+}
+
+.alert {
+    border-radius: 0.25rem;
 }
