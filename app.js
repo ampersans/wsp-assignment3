@@ -4,7 +4,7 @@ const express = require("express");
 const helmet = require("helmet");
 const methodOverride = require("method-override");
 const connectDB = require("./config/database");
-const equipmentRoutes = require("./routes/equipmentRoutes");
+const equipmentRoutes = require("./routes/equiproutes");
 
 const app = express();
 
@@ -23,7 +23,7 @@ app.get("/", (req, res) => {
     res.render("home", { title: "Home" });
 });
 
-app.use("/equipment", equipmentRoutes);
+app.use("/equipment", equiproutes);
 
 app.use((req, res) => {
     res.status(404).render("404", { title: "Page Not Found" });
@@ -42,7 +42,7 @@ const PORT = process.env.PORT || 3000;
 connectDB()
     .then(() => {
         app.listen(PORT, () => {
-            console.log(`Rewind Music Rentals running on port ${PORT}`);
+            console.log(`MSR Music Rentals running on port ${PORT}`);
         });
     })
     .catch(() => {

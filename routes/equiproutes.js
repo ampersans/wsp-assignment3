@@ -1,6 +1,6 @@
 const express = require("express");
 const { body } = require("express-validator");
-const controller = require("../controllers/equipmentController");
+const controller = require("../controllers/equipcontroller");
 
 const router = express.Router();
 
