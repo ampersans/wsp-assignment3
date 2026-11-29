@@ -1,0 +1,13 @@
+<%- include("../partials/header", { title }) %>
+<h1>Equipment Details</h1>
+<table class="table table-bordered">
+    <tr><th>Name</th><td><%= item.name %></td></tr>
+    <tr><th>Category</th><td><%= item.category %></td></tr>
+    <tr><th>Brand</th><td><%= item.brand %></td></tr>
+    <tr><th>Description</th><td><%= item.description %></td></tr>
+    <tr><th>Daily Rate</th><td>$<%= Number(item.dailyRate).toFixed(2) %></td></tr>
+    <tr><th>Availability</th><td><%= item.availability %></td></tr>
+</table>
+<a class="btn btn-primary" href="/equipment/edit/<%= item._id %>">Edit</a>
+<a class="btn btn-secondary" href="/equipment">Back to Equipment</a>
+<%- include("../partials/footer") %>
