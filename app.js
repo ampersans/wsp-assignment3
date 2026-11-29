@@ -4,19 +4,29 @@ const express = require("express");
 const helmet = require("helmet");
 const methodOverride = require("method-override");
 const connectDB = require("./config/database");
-const equipmentRoutes = require("./routes/equiproutes");
+const equiproutes = require("./routes/equiproutes");
 
 const app = express();
 
 
 app.set('view engine', "ejs");
-app.use(helmet());
+app.use(
+    helmet({
+        contentSecurityPolicy: {
+            directives: {
+                ...helmet.contentSecurityPolicy.getDefaultDirectives(),
+                "script-src": ["'self'", "https://cdn.jsdelivr.net"],
+            },
+        },
+    })
+);
 
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
 
 app.use(methodOverride("_method"));
 app.use(express.static("public"));
+
 
 
 app.get("/", (req, res) => {

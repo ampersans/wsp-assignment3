@@ -1,0 +1,22 @@
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background: #fff;
+}
+
+h1, h2 {
+    margin-bottom: 1rem;
+}
+
+.form-basic {
+    max-width: 650px;
+}
+
+.actions {
+    white-space: nowrap;
+}
+
+footer {
+    color: #555;
+}
